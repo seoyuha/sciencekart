@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: sciencekart
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /healthz
+    envVars:
+      - fromGroup: teacher-password

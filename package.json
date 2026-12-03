@@ -1,0 +1,18 @@
+{
+  "name": "sciencekart",
+  "version": "1.0.0",
+  "description": "과학 카트 대폭주 - 3학년 과학 복습 카트 레이스",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "UNLICENSED",
+  "dependencies": {
+    "express": "^5.3.0",
+    "socket.io": "^4.8.4"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "private": true
+}
